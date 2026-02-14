@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output files
+*.out
+*.err
+
+# OS files
+.DS_Store
